@@ -1,0 +1,22 @@
+MISS: Day2 title
+MISS: Day2 subtitle
+MISS: Day2 full timeline
+MISS: Day2 hotel
+MISS: Day3 title
+MISS: Day3 Zuihoden fix
+MISS: Day3 junli fix
+MISS: Day6 title
+MISS: Day6 subtitle
+MISS: Day6 Karuizawa timeline
+MISS: Day8 baseball
+MISS: Day8 baseball alt
+MISS: 牡蠣 fix
+MISS: 海嘯 fix
+MISS: 防波堤 fix
+MISS: 新幹線 fix
+MISS: 新干線 fix
+MISS: 燒肉 fix
+MISS: 冷知識 fix
+MISS: 肉質 fix
+
+Done!
